@@ -208,4 +208,6 @@ Final Notes
 
 This project focuses on how an intelligent agent should think, not just how it should click.
 
+Video Expalination -> https://drive.google.com/file/d/12L_sEvoFjs9oTBwY7hlxW7q7T09jfqWu/view
+
 A partially autonomous system with strong reasoning and graceful failure handling is often more valuable than a brittle, over-scripted solution.
