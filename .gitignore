@@ -1,0 +1,17 @@
+node_modules
+# Environment variables
+.env
+
+# Runtime outputs
+outputs/
+screenshots/
+logs/
+
+# Node
+node_modules/
+
+# Build
+dist/
+
+# OS files
+.DS_Store
